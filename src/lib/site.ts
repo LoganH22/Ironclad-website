@@ -14,6 +14,11 @@ export const DEMO_URL = `${LOGIN_URL}/demo`;
 // engines read. Keep in step with the Services page.
 export const SERVICES = [
   {
+    name: "Bookkeeping & Books Cleanup",
+    description:
+      "A one-time cleanup and reconciliation of behind or disorganized books, followed by ongoing bookkeeping and monthly reporting.",
+  },
+  {
     name: "Cash Flow Tracking",
     description:
       "Clear, ongoing tracking of cash in and cash out, with early warning on shortfalls and a regular reporting cadence.",

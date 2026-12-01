@@ -5,6 +5,7 @@ import Reveal from "@/components/Reveal";
 import Button from "@/components/Button";
 import Eyebrow from "@/components/Eyebrow";
 import {
+  BookIcon,
   ChartIcon,
   CalculatorIcon,
   ShieldIcon,
@@ -16,11 +17,23 @@ import { pageMetadata } from "@/lib/site";
 export const metadata: Metadata = pageMetadata({
   title: "Services | Ironclad Consulting Group – Lancaster, PA",
   description:
-    "Cash flow tracking, budget building, business valuation, and management consulting services from Ironclad Consulting Group in Lancaster, PA.",
+    "Bookkeeping and books cleanup, cash flow tracking, budget building, business valuation, and management consulting services from Ironclad Consulting Group in Lancaster, PA.",
   path: "/services",
 });
 
 const SERVICES = [
+  {
+    icon: BookIcon,
+    title: "Bookkeeping & Books Cleanup",
+    description:
+      "Everything else starts with accurate books. We clean up what's behind or out of order, then keep it current so you can trust your numbers.",
+    items: [
+      "One-time cleanup and reconciliation of past months",
+      "Ongoing weekly or monthly bookkeeping",
+      "Monthly financial reporting (P&L)",
+      "Books you can hand to your accountant, lender, or a buyer",
+    ],
+  },
   {
     icon: ChartIcon,
     title: "Cash Flow Tracking",
@@ -116,8 +129,9 @@ export default function ServicesPage() {
               Services
             </h1>
             <p className="mt-4 max-w-2xl text-lg leading-relaxed text-white/70">
-              Four core services designed to give you a clear financial
-              picture and a steady hand on management decisions.
+              Five core services designed to give you a clear financial
+              picture and a steady hand on management decisions. A
+              good place to start is bookkeeping or a books cleanup.
             </p>
           </Reveal>
         </Container>

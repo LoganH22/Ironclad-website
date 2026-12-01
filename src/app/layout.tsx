@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: "Financial & Management Consulting in Lancaster, PA | Ironclad",
   description:
-    "Financial and management consulting for growing Lancaster, PA businesses: cash flow tracking, real budgets, business valuation, and hands-on guidance.",
+    "Financial and management consulting for growing Lancaster, PA businesses: bookkeeping and books cleanup, cash flow tracking, real budgets, business valuation, and hands-on guidance.",
 };
 
 export const viewport: Viewport = {
@@ -43,7 +43,7 @@ const businessSchema = {
       "@id": `${SITE_URL}/#business`,
       name: SITE_NAME,
       description:
-        "Financial and management consulting: cash flow tracking, budget building, business valuation, and hands-on operating guidance.",
+        "Financial and management consulting: bookkeeping and books cleanup, cash flow tracking, budget building, business valuation, and hands-on operating guidance.",
       url: SITE_URL,
       logo: `${SITE_URL}/logo/04-mark-navy-steel.svg`,
       image: `${SITE_URL}/opengraph-image`,

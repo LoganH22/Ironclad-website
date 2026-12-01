@@ -5,6 +5,7 @@ import Reveal from "@/components/Reveal";
 import Button from "@/components/Button";
 import Eyebrow from "@/components/Eyebrow";
 import {
+  BookIcon,
   ChartIcon,
   CalculatorIcon,
   CompassIcon,
@@ -16,11 +17,17 @@ import { pageMetadata } from "@/lib/site";
 export const metadata: Metadata = pageMetadata({
   title: "Financial & Management Consulting in Lancaster, PA | Ironclad",
   description:
-    "Financial and management consulting for growing Lancaster, PA businesses: cash flow tracking, real budgets, business valuation, and hands-on guidance.",
+    "Financial and management consulting for growing Lancaster, PA businesses: bookkeeping and books cleanup, cash flow tracking, real budgets, business valuation, and hands-on guidance.",
   path: "/",
 });
 
 const SERVICES = [
+  {
+    icon: BookIcon,
+    title: "Bookkeeping & Books Cleanup",
+    description:
+      "Behind on your books, or never had them set up right? We clean them up, then keep them current so you can trust your numbers.",
+  },
   {
     icon: ChartIcon,
     title: "Cash Flow Tracking",
@@ -90,7 +97,7 @@ export default function Home() {
             </h1>
             <p className="mt-6 max-w-lg text-lg leading-relaxed text-white/70">
               Ironclad Consulting Group helps growing businesses across
-              Lancaster County track cash flow, build real budgets,
+              Lancaster County get their books in order, track cash flow, build real budgets,
               understand what they&apos;re worth, and make sound management
               decisions.
             </p>
@@ -161,7 +168,7 @@ export default function Home() {
           <Reveal className="max-w-2xl">
             <Eyebrow>What we do</Eyebrow>
             <h2 className="mt-4 text-3xl font-semibold tracking-tight text-foreground">
-              Four core services, one steady footing.
+              Five core services, one steady footing.
             </h2>
           </Reveal>
 
@@ -170,7 +177,7 @@ export default function Home() {
               <Reveal
                 key={title}
                 delay={i * 60}
-                className="group border-t border-border pt-6"
+                className={`group border-t border-border pt-6${i === 0 ? " sm:col-span-2" : ""}`}
               >
                 <div className="flex items-start gap-4">
                   <Icon className="mt-1 size-6 shrink-0 text-brass" />

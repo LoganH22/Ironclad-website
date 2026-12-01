@@ -60,6 +60,24 @@ export function ChartIcon({ className = "size-6" }: IconProps) {
   );
 }
 
+export function BookIcon({ className = "size-6" }: IconProps) {
+  return (
+    <svg
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth={1.5}
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      className={className}
+      aria-hidden="true"
+    >
+      <path d="M12 6.5C10.5 5.3 8.3 4.8 5 4.8v13c3.3 0 5.5.5 7 1.7 1.5-1.2 3.7-1.7 7-1.7v-13c-3.3 0-5.5.5-7 1.7Z" />
+      <path d="M12 6.5v13" />
+    </svg>
+  );
+}
+
 export function CalculatorIcon({ className = "size-6" }: IconProps) {
   return (
     <svg

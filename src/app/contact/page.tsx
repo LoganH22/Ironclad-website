@@ -8,7 +8,7 @@ import { pageMetadata } from "@/lib/site";
 export const metadata: Metadata = pageMetadata({
   title: "Contact | Ironclad Consulting Group – Lancaster, PA",
   description:
-    "Get in touch with Ironclad Consulting Group in Lancaster, PA for cash flow tracking, budgeting, valuation, and management consulting services.",
+    "Get in touch with Ironclad Consulting Group in Lancaster, PA for bookkeeping and books cleanup, cash flow tracking, budgeting, valuation, and management consulting services.",
   path: "/contact",
 });
 
